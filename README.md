@@ -123,7 +123,7 @@ Welcome to my GitHub profile! I'm a 18-year-old aspiring computer scientist, cur
 ## 📊 Additional Metrics
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/BlackHawk616/BlackHawk616/main/github-metrics.svg" alt="GitHub Metrics" width="800" />
+  <img src="https://raw.githubusercontent.com/BlackHawk616/BlackHawk616/d5613abd4af5beb34c024d2e05efd3a959bdfbbc/github-metrics.svg" alt="GitHub Metrics" width="800" />
 </p>
 
 
