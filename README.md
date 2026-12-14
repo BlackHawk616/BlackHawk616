@@ -1,7 +1,6 @@
 # 👋 Hello, I'm Sri Ram Charan!
 
-
-Welcome to my GitHub profile! I'm a 18-year-old aspiring computer scientist, currently learning and exploring the vast world of technology.
+Welcome to my GitHub profile! I'm an 18-year-old aspiring computer scientist, currently learning and exploring the vast world of technology.
 
 ## 👨‍💻 About Me
 
@@ -14,8 +13,7 @@ Welcome to my GitHub profile! I'm a 18-year-old aspiring computer scientist, cur
   - **Friday:** Another Marvel AI clone with unique features
   - **EDITH:** Advanced functionalities inspired by Marvel's EDITH
   - **Current Project:** Working on a big, exciting project (stay tuned for updates!)
-- 👨‍💻 All of my projects are available at [https://portfolio-sriramcharan.vercel.app/](https://portfolio-sriramcharan.vercel.app/)
-
+- 👨‍💻 All of my projects are available at [portfolio-sriramcharan.vercel.app](https://portfolio-sriramcharan.vercel.app/)
 
 ## 🛠️ Skills
 
@@ -99,7 +97,6 @@ Welcome to my GitHub profile! I'm a 18-year-old aspiring computer scientist, cur
   </a>
 </p>
 
-
 ## 📫 Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/sri-ram-charan-5533272b0/)
@@ -108,10 +105,14 @@ Welcome to my GitHub profile! I'm a 18-year-old aspiring computer scientist, cur
 [![Stack Overflow](https://img.shields.io/badge/-Stack%20Overflow-F58025?logo=stackoverflow&logoColor=white&style=for-the-badge)](https://stackoverflow.com/users/19957884/black-hawk?tab=profile)
 [![Instagram](https://img.shields.io/badge/-Instagram-E4405F?logo=instagram&logoColor=white&style=for-the-badge)](https://www.instagram.com/sri_ram___charan)
 [![Monkeytype](https://img.shields.io/badge/-Monkeytype-FF4500?logo=monkeytype&logoColor=white&style=for-the-badge)](https://monkeytype.com/profile/Charan0616)
+
 ## 🌟 My GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BlackHawk616&show_icons=true&theme=radical" alt="Your GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=BlackHawk616&show_icons=true&theme=radical" alt="BlackHawk616's GitHub Stats" />
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BlackHawk616&theme=dracula&hide_border=true" alt="BlackHawk616's Streak" />
 </p>
 
 ## 🔥 My Top Languages
@@ -123,8 +124,7 @@ Welcome to my GitHub profile! I'm a 18-year-old aspiring computer scientist, cur
 ## 📊 Additional Metrics
 
 <p align="center">
-  <img src="https://github.com/BlackHawk616/BlackHawk616/blob/main/github-metrics.svg" alt="GitHub Metrics" width="800" />
+  <img src="./github-metrics.svg" alt="GitHub Metrics" width="800" />
 </p>
-
 
 Thank you for visiting my profile! Feel free to reach out and connect. Let's build and innovate together! 🚀
