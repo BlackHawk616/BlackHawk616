@@ -6,8 +6,8 @@ Welcome to my GitHub profile! I'm an 18-year-old aspiring computer scientist, cu
 
 - 🎓 **Education:** Learning Computer Science and Engineering (CSE)
 - 🧑‍💼 **Languages:**
-  - **Learned:** C, C++, Python, Java, MySQL
-  - **Learning:** JavaScript, AI, ML, Deep Learning, NLP
+  - **Learned:**  Python, MySQL
+  - **Learning:** AI, ML, Deep Learning, NLP
 - 🛠️ **Projects:**
   - **JARVIS:** A virtual assistant inspired by Marvel's AI
   - **Friday:** Another Marvel AI clone with unique features
