@@ -124,7 +124,7 @@ Welcome to my GitHub profile! I'm an 18-year-old aspiring computer scientist, cu
 ## 📊 Additional Metrics
 
 <p align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics" width="800" />
+  <img src="https://github.com/BlackHawk616/BlackHawk616/blob/main/github-metrics.svg" alt="GitHub Metrics" width="800" />
 </p>
 
 Thank you for visiting my profile! Feel free to reach out and connect. Let's build and innovate together! 🚀
